@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.technortal.movieticketbookingsystemtechnortal.controller.MovieDetailController">
+    <children>
+        <ImageView fx:id="imageView" fitHeight="391.0" fitWidth="312.0" layoutX="-1.0" pickOnBounds="true" />
+        <Separator layoutX="305.0" layoutY="8.0" orientation="VERTICAL" prefHeight="382.0" prefWidth="11.0" />
+        <Label layoutX="328.0" layoutY="54.0" text="Movie Title">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <TextField fx:id="titleField" editable="false" layoutX="429.0" layoutY="51.0">
+         <font>
+            <Font size="16.0" />
+         </font></TextField>
+        <Label layoutX="328.0" layoutY="99.0" text="Description">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <Label layoutX="329.0" layoutY="189.0" text="Genre">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <TextField fx:id="genreField" editable="false" layoutX="430.0" layoutY="185.0">
+         <font>
+            <Font size="16.0" />
+         </font></TextField>
+        <Label layoutX="329.0" layoutY="245.0" text="Duration">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <TextField fx:id="durationField" editable="false" layoutX="430.0" layoutY="241.0">
+         <font>
+            <Font size="16.0" />
+         </font></TextField>
+        <Label layoutX="328.0" layoutY="293.0" prefHeight="26.0" prefWidth="89.0" text="Release Date">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <Button layoutX="430.0" layoutY="343.0" mnemonicParsing="false" onAction="#bookBtnClicked" prefHeight="31.0" prefWidth="89.0" text="Book">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </Button>
+      <TextField fx:id="releaseDateField" editable="false" layoutX="430.0" layoutY="293.0">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="descriptionField" editable="false" layoutX="429.0" layoutY="99.0" prefHeight="59.0" prefWidth="280.0">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </TextField>
+    </children>
+</AnchorPane>
