@@ -9,9 +9,9 @@ public class DBConfig {
 
     static {
         HikariConfig config = new HikariConfig();
-        config.setJdbcUrl("jdbc:mysql://localhost:3306/mtbs");
+        config.setJdbcUrl("jdbc:mysql://localhost:3306/technortal");
         config.setUsername("root");
-        config.setPassword("iloveu");
+        config.setPassword("ingyin");
 
         HikariDataSource dataSource = new HikariDataSource(config);
         jdbcTemplate = new JdbcTemplate(dataSource);
